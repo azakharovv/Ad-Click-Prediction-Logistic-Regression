@@ -29,7 +29,7 @@ I implemented a Logistic Regression model with the following results:
 > **Business Impact**: By minimizing False Positives to only 5 cases, the model effectively reduces wasted advertising budget on uninterested users.
 
 ### 📊 Multi-Variable Correlation Analysis
-![Feature Pairplot](./images/pairplot.jpg)
+![Feature Pairplot](./images/pairplot.png)
 
 **Insights:**
 * **Class Separation**: The pairplot reveals distinct clusters for users who clicked vs. those who didn't, especially when comparing 'Daily Internet Usage' and 'Daily Time Spent on Site'.
