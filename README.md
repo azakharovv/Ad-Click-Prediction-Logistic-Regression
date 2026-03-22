@@ -27,3 +27,17 @@ I implemented a Logistic Regression model with the following results:
 | **Actual: Yes** | **10** (FN) | **184** (TP) |
 
 > **Business Impact**: By minimizing False Positives to only 5 cases, the model effectively reduces wasted advertising budget on uninterested users.
+
+### 📊 Multi-Variable Correlation Analysis
+![Feature Pairplot](./images/pairplot.jpg)
+
+**Insights:**
+* **Class Separation**: The pairplot reveals distinct clusters for users who clicked vs. those who didn't, especially when comparing 'Daily Internet Usage' and 'Daily Time Spent on Site'.
+* **Predictive Strength**: Features like 'Daily Internet Usage' show a clear bimodal distribution, making them strong candidates for the Logistic Regression model.
+
+### 📈 Demographic Distribution: Age vs. Area Income
+![Age and Income Jointplot](./images/jointplot.png)
+
+**Insights:**
+* **Target Demographic**: The highest density of users is concentrated in the **30-40 age bracket** with an annual area income of **$60,000 - $70,000**.
+* **Data Integrity**: Both variables follow a near-normal distribution with no significant outliers, ensuring high model stability and reliability.
